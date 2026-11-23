@@ -1,7 +1,7 @@
 {
   "total": 1149,
-  "average_score": 90.3,
-  "high_confidence_pct": 90.3,
+  "average_score": 90.2,
+  "high_confidence_pct": 90.2,
   "quality_passed": true,
   "entries": {
     "DK-101": {
@@ -393,11 +393,12 @@
       "name": "Odsherred",
       "provider": "microsoft",
       "domain": "odsherred.dk",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "DK-316": {
@@ -435,14 +436,14 @@
     },
     "DK-329": {
       "name": "Ringsted",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "ringsted.dk",
-      "confidence": 80,
+      "confidence": 85,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "DK-330": {
@@ -876,11 +877,11 @@
       "name": "Struer",
       "provider": "microsoft",
       "domain": "struer.dk",
-      "confidence": 90,
+      "confidence": 100,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -1095,26 +1096,24 @@
     },
     "DK-813": {
       "name": "Frederikshavn",
-      "provider": "microsoft",
+      "provider": "local-isp",
       "domain": "frederikshavn.dk",
       "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "DK-820": {
       "name": "Vesthimmerland",
       "provider": "microsoft",
       "domain": "vesthimmerland.dk",
-      "confidence": 95,
+      "confidence": 75,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -1393,9 +1392,9 @@
       "name": "Föglö",
       "provider": "microsoft",
       "domain": "foglo.ax",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -2584,12 +2583,11 @@
       "name": "Kustavi",
       "provider": "microsoft",
       "domain": "kustavi.fi",
-      "confidence": 85,
+      "confidence": 93,
       "flags": [
-        "multiple_mx",
-        "independent_mx_with_cloud_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -4906,12 +4904,11 @@
       "name": "Eiðis kommuna",
       "provider": "microsoft",
       "domain": "eidi.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-02": {
@@ -4952,21 +4949,20 @@
       "name": "Fugloyar kommuna",
       "provider": "microsoft",
       "domain": "fugloy.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-06": {
       "name": "Hovs kommuna",
       "provider": "microsoft",
       "domain": "hov.fo",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -4988,24 +4984,22 @@
       "name": "Hvalbiar kommuna",
       "provider": "microsoft",
       "domain": "hvalba.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-09": {
       "name": "Hvannasunds kommuna",
       "provider": "microsoft",
       "domain": "hvannasund.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-10": {
@@ -5026,24 +5020,22 @@
       "name": "Kunoyar kommuna",
       "provider": "microsoft",
       "domain": "kunoy.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-12": {
       "name": "Kvívíkar kommuna",
       "provider": "microsoft",
       "domain": "kvivik.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-13": {
@@ -5147,9 +5139,9 @@
       "name": "Sumbiar kommuna",
       "provider": "microsoft",
       "domain": "sumba.fo",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -5231,12 +5223,11 @@
       "name": "Vestmanna kommuna",
       "provider": "microsoft",
       "domain": "vestmanna.fo",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "FO-29": {
@@ -5619,7 +5610,7 @@
     },
     "IS-0026": {
       "name": "Kaldrananeshreppur",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "drangsnes.is",
       "confidence": 85,
       "flags": [
@@ -7637,11 +7628,12 @@
       "name": "Kongsberg",
       "provider": "microsoft",
       "domain": "kongsberg.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7710,11 +7702,12 @@
       "name": "Krødsherad",
       "provider": "microsoft",
       "domain": "krodsherad.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7794,11 +7787,12 @@
       "name": "Sigdal",
       "provider": "microsoft",
       "domain": "sigdal.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7806,11 +7800,12 @@
       "name": "Flesberg",
       "provider": "microsoft",
       "domain": "flesberg.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7818,11 +7813,12 @@
       "name": "Rollag",
       "provider": "microsoft",
       "domain": "rollag.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7830,11 +7826,12 @@
       "name": "Nore og Uvdal",
       "provider": "microsoft",
       "domain": "nore-og-uvdal.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -8502,11 +8499,12 @@
       "name": "Notodden",
       "provider": "microsoft",
       "domain": "notodden.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -8599,11 +8597,12 @@
       "name": "Hjartdal",
       "provider": "microsoft",
       "domain": "hjartdal.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -8611,11 +8610,12 @@
       "name": "Tinn",
       "provider": "microsoft",
       "domain": "tinn.kommune.no",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -10276,8 +10276,9 @@
       "name": "Loppa",
       "provider": "microsoft",
       "domain": "loppa.kommune.no",
-      "confidence": 90,
+      "confidence": 93,
       "flags": [
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -10930,23 +10931,25 @@
     },
     "SE-0509": {
       "name": "Ödeshög",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "odeshog.se",
-      "confidence": 75,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0512": {
       "name": "Ydre",
       "provider": "google",
       "domain": "ydre.se",
-      "confidence": 75,
+      "confidence": 55,
       "flags": [
         "multiple_mx",
         "spf_strict",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -10967,10 +10970,11 @@
       "name": "Boxholm",
       "provider": "google",
       "domain": "boxholm.se",
-      "confidence": 75,
+      "confidence": 55,
       "flags": [
         "multiple_mx",
         "spf_strict",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -10978,10 +10982,11 @@
       "name": "Åtvidaberg",
       "provider": "google",
       "domain": "atvidaberg.se",
-      "confidence": 75,
+      "confidence": 55,
       "flags": [
         "multiple_mx",
         "spf_strict",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -11452,10 +11457,11 @@
       "name": "Vimmerby",
       "provider": "google",
       "domain": "vimmerby.se",
-      "confidence": 75,
+      "confidence": 55,
       "flags": [
         "multiple_mx",
         "spf_strict",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -11570,11 +11576,10 @@
       "name": "Burlöv",
       "provider": "microsoft",
       "domain": "burlov.se",
-      "confidence": 83,
+      "confidence": 93,
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:aws+microsoft",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -11633,11 +11638,10 @@
       "name": "Kävlinge",
       "provider": "microsoft",
       "domain": "kavlinge.se",
-      "confidence": 83,
+      "confidence": 93,
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:aws+mailgun+microsoft",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -12928,10 +12932,9 @@
       "name": "Karlskoga",
       "provider": "microsoft",
       "domain": "karlskoga.se",
-      "confidence": 95,
+      "confidence": 75,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -13282,11 +13285,12 @@
       "name": "Ovanåker",
       "provider": "microsoft",
       "domain": "ovanaker.se",
-      "confidence": 80,
+      "confidence": 95,
       "flags": [
         "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-2132": {
