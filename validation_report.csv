@@ -3,11 +3,9 @@ IS-0012,Fljótsdalshreppur,unknown,fljotsdal.is,15,no_mx; no_spf; provider_unkno
 IS-0042,Skeiða- og Gnúpverjahreppur,unknown,sogsveit.is,15,no_mx; no_spf; provider_unknown
 IS-0043,Skorradalshreppur,unknown,skorradalshr.is,15,no_mx; no_spf; provider_unknown
 DK-316,Holbæk,independent,holbaek.dk,50,no_spf; provider_classified
-SE-0560,Boxholm,google,boxholm.se,55,multiple_mx; spf_strict; mx_spf_mismatch; provider_classified
 DK-810,Brønderslev,microsoft,bronderslev.dk,55,multiple_mx; no_spf; provider_classified; provider_via_gateway_spf
 IS-0021,Hvalfjarðarsveit,local-isp,hvalfjordur.is,55,multiple_mx; no_spf; provider_classified
 SE-0884,Vimmerby,google,vimmerby.se,55,multiple_mx; spf_strict; mx_spf_mismatch; provider_classified
-SE-0512,Ydre,google,ydre.se,55,multiple_mx; spf_strict; mx_spf_mismatch; provider_classified
 SE-0561,Åtvidaberg,google,atvidaberg.se,55,multiple_mx; spf_strict; mx_spf_mismatch; provider_classified
 SE-1285,Eslöv,microsoft,eslov.se,68,spf_softfail; provider_classified
 SE-1082,Karlshamn,microsoft,karlshamn.se,68,spf_softfail; provider_classified
@@ -44,6 +42,7 @@ SE-0125,Ekerö,microsoft,ekero.se,73,spf_softfail; provider_classified; autodisc
 NO-5036,Frosta,microsoft,frosta.kommune.no,73,spf_softfail; provider_classified; autodiscover_confirms
 SE-1960,Kungsör,microsoft,kungsor.se,73,spf_softfail; provider_classified; autodiscover_confirms
 SE-1983,Köping,microsoft,koping.se,73,spf_softfail; provider_classified; autodiscover_confirms
+NO-1851,Lødingen,microsoft,lodingen.kommune.no,73,spf_softfail; provider_classified; autodiscover_confirms
 NO-5034,Meråker,microsoft,meraker.kommune.no,73,spf_softfail; provider_classified; autodiscover_confirms
 NO-5059,Orkland,microsoft,orkland.kommune.no,73,spf_softfail; provider_classified; autodiscover_confirms
 NO-5032,Selbu,microsoft,selbu.kommune.no,73,spf_softfail; provider_classified; autodiscover_confirms
@@ -123,7 +122,7 @@ NO-5045,Grong,microsoft,grong.kommune.no,80,spf_strict; independent_mx_with_clou
 NO-1580,Haram,microsoft,haram.kommune.no,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
 SE-0331,Heby,microsoft,heby.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 NO-5056,Hitra,microsoft,hitra.kommune.no,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
-SE-2104,Hofors,local-isp,hofors.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
+SE-2104,Hofors,independent,hofors.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; autodiscover_suggests:microsoft
 SE-2184,Hudiksvall,local-isp,hudiksvall.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 SE-1266,Hörby,microsoft,horby.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 SE-1267,Höör,microsoft,hoor.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
@@ -144,7 +143,6 @@ SE-2281,Sundsvall,microsoft,sundsvall.se,80,spf_strict; independent_mx_with_clou
 DK-540,Sønderborg,microsoft,soenderborg.dk,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 SE-0360,Tierp,microsoft,tierp.se,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 SE-1737,Torsby,microsoft,torsby.se,80,multiple_mx; spf_strict; independent_mx_with_cloud_spf; multi_provider_spf:microsoft+telia; provider_classified; provider_via_gateway_spf; autodiscover_confirms
-FI-889,Utajärvi,local-isp,utajarvi.fi,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 NO-5607,Vadsø,local-isp,vadso.kommune.no,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 SE-2021,Vansbro,microsoft,vansbro.se,80,multiple_mx; spf_strict; independent_mx_with_cloud_spf; multi_provider_spf:google+mailjet+microsoft; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 FO-26,Vága kommuna,independent,vaga.fo,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; autodiscover_suggests:microsoft
@@ -202,7 +200,7 @@ DK-169,Høje-Taastrup,microsoft,htk.dk,85,spf_strict; independent_mx_with_cloud_
 FI-139,Ii,microsoft,ii.fi,85,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 FI-148,Inari,microsoft,inari.fi,85,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 FI-152,Isokyrö,microsoft,isokyro.fi,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
-IS-0026,Kaldrananeshreppur,independent,drangsnes.is,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified
+IS-0026,Kaldrananeshreppur,local-isp,drangsnes.is,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified
 FI-320,Kemijärvi,microsoft,kemijarvi.fi,85,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 FI-241,Keminmaa,microsoft,keminmaa.fi,85,spf_strict; mx_spf_match; multi_provider_spf:aws+microsoft; provider_classified; autodiscover_confirms
 FI-272,Kokkola,local-isp,kokkola.fi,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified
@@ -271,6 +269,7 @@ NO-4026,Tinn,microsoft,tinn.kommune.no,85,spf_strict; independent_mx_with_cloud_
 SE-0834,Torså,microsoft,torsas.se,85,spf_strict; mx_spf_match; multi_provider_spf:google+microsoft; provider_classified; autodiscover_confirms
 SE-1473,Töreboda,microsoft,toreboda.se,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
 SE-0114,Upplands Väsby,microsoft,upplandsvasby.se,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
+FI-889,Utajärvi,microsoft,utajarvi.fi,85,spf_strict; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 FI-785,Vaala,microsoft,vaala.fi,85,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 SE-0665,Vaggeryd,microsoft,vaggeryd.se,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
 SE-0683,Värnamo,microsoft,varnamo.se,85,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
@@ -593,6 +592,7 @@ IS-0005,Borgarbyggð,microsoft,borgarbyggd.is,95,spf_strict; mx_spf_match; provi
 SE-0885,Borgholm,microsoft,borgholm.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 DK-400,Bornholm,microsoft,brk.dk,95,multiple_mx; spf_strict; mx_spf_match; provider_classified
 SE-1490,Borås,local-isp,boras.se,95,multiple_mx; spf_strict; mx_spf_match; provider_classified
+SE-0560,Boxholm,microsoft,boxholm.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 FI-035,Brändö,microsoft,brando.ax,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 DK-153,Brøndby,microsoft,brondby.dk,95,multiple_mx; spf_strict; mx_spf_match; provider_classified
 NO-1813,Brønnøy,microsoft,bronnoy.kommune.no,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
@@ -818,7 +818,6 @@ NO-5536,Lyngen,microsoft,lyngen.kommune.no,95,spf_strict; mx_spf_match; provider
 SE-1484,Lysekil,microsoft,lysekil.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 NO-4642,Lærdal,microsoft,laerdal.kommune.no,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 DK-825,Læsø,microsoft,laesoe.dk,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
-NO-1851,Lødingen,microsoft,lodingen.kommune.no,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 NO-3222,Lørenskog,microsoft,lorenskog.kommune.no,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 NO-3412,Løten,local-isp,loten.kommune.no,95,multiple_mx; spf_strict; mx_spf_match; provider_classified
 FI-475,Maalahti,microsoft,malax.fi,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
@@ -1098,6 +1097,7 @@ SE-1487,Vänersborg,microsoft,vanersborg.se,95,spf_strict; mx_spf_match; provide
 NO-3435,Vågå,microsoft,vaga.kommune.no,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 SE-1442,Vårgårda,microsoft,vargarda.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 FI-946,Vöyri,microsoft,vora.fi,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
+SE-0512,Ydre,microsoft,ydre.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 FI-977,Ylivieska,microsoft,ylivieska.fi,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IS-0060,Ásahreppur,microsoft,asahreppur.is,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 SE-0765,Älmhult,microsoft,almhult.se,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms

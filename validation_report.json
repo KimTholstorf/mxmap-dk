@@ -1,7 +1,7 @@
 {
   "total": 1149,
   "average_score": 90.2,
-  "high_confidence_pct": 90.2,
+  "high_confidence_pct": 90.3,
   "quality_passed": true,
   "entries": {
     "DK-101": {
@@ -4593,13 +4593,14 @@
     },
     "FI-889": {
       "name": "Utajärvi",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "utajarvi.fi",
-      "confidence": 80,
+      "confidence": 85,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "FI-890": {
@@ -5610,7 +5611,7 @@
     },
     "IS-0026": {
       "name": "Kaldrananeshreppur",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "drangsnes.is",
       "confidence": 85,
       "flags": [
@@ -7020,10 +7021,9 @@
       "name": "Lødingen",
       "provider": "microsoft",
       "domain": "lodingen.kommune.no",
-      "confidence": 95,
+      "confidence": 73,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
+        "spf_softfail",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -10943,14 +10943,14 @@
     },
     "SE-0512": {
       "name": "Ydre",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "ydre.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0513": {
@@ -10968,14 +10968,14 @@
     },
     "SE-0560": {
       "name": "Boxholm",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "boxholm.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0561": {
@@ -13272,13 +13272,14 @@
     },
     "SE-2104": {
       "name": "Hofors",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "hofors.se",
       "confidence": 80,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_suggests:microsoft"
       ]
     },
     "SE-2121": {

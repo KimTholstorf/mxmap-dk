@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T14:41:29.226904+00:00",
+  "generated": "2026-11-30T15:25:57.254186+00:00",
   "companies": [
     {
       "ticker": "NOKIA",
@@ -114,7 +114,7 @@
       "mx": [
         "upm-com.mail.protection.outlook.com"
       ],
-      "spf": "v=spf1 ip4:176.98.164.41 ip4:176.98.164.47 ip4:193.24.71.10 ip4:207.54.65.76 ip4:148.139.1.2 ip4:148.139.0.2 ip4:207.54.67.121 ip4:67.231.148.140 ip4:67.231.156.139 ip4:193.66.190.13 ip4:193.66.190.14 ip4:146.177.4.183 a:c.spf.service-now.com include:spf.mailjet.com include:_spf.salesforce.com include:spf.sofor.fi include:et._spf.pardot.com include:spf.protection.outlook.com -all",
+      "spf": "v=spf1 ip4:176.98.164.41 ip4:176.98.164.47 ip4:193.24.71.10 ip4:207.54.65.76 ip4:148.139.1.2 ip4:148.139.0.2 ip4:207.54.67.121 ip4:67.231.148.140 ip4:67.231.156.139 ip4:193.66.190.13 ip4:193.66.190.14 ip4:146.177.4.183 ip4:135.220.249.80 a:c.spf.service-now.com include:spf.mailjet.com include:_spf.salesforce.com include:spf.sofor.fi include:et._spf.pardot.com include:spf.protection.outlook.com -all",
       "mx_countries": [
         "US"
       ],

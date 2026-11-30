@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T14:44:26.160189+00:00",
+  "generated": "2026-11-30T15:29:47.258996+00:00",
   "companies": [
     {
       "ticker": "ARION",
@@ -16,9 +16,7 @@
         "mxb-009aaa02.gslb.pphosted.com"
       ],
       "spf": "v=spf1 ip4:88.151.48.0/22 include:spf-009aaa01.pphosted.com include:spf-009aaa02.pphosted.com include:spf.protection.outlook.com include:customers.clickdimensions.com include:stspg-customer.com -all",
-      "mx_countries": [
-        "US"
-      ],
+      "mx_countries": [],
       "gateway": "proofpoint",
       "tenant": "Managed",
       "provider": "microsoft",
@@ -161,9 +159,7 @@
         "mxb-00a47401.gslb.pphosted.com"
       ],
       "spf": "v=spf1 include:_spf.zenter.is include:spf.hysing.is include:spf.mandrillapp.com include:customers.clickdimensions.com include:spf.protection.outlook.com include:spf-00a47401.pphosted.com include:mail.zendesk.com -all",
-      "mx_countries": [
-        "US"
-      ],
+      "mx_countries": [],
       "gateway": "proofpoint",
       "tenant": "Managed",
       "provider": "microsoft",
@@ -185,9 +181,7 @@
         "ossur-com.mail.protection.outlook.com"
       ],
       "spf": "v=spf1 include:_s88594838.fdmarc.net ~all",
-      "mx_countries": [
-        "US"
-      ],
+      "mx_countries": [],
       "gateway": null,
       "tenant": null,
       "provider": "microsoft",
