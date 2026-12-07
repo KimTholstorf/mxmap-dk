@@ -1,5 +1,5 @@
 {
-  "generated":"2026-11-30T15:09:48Z",
+  "generated":"2026-12-07T14:50:41Z",
   "total":1149,
   "counts":{
     "google":16,
@@ -104,9 +104,9 @@
         "selector2":"selector2-balk-dk._domainkey.balkdk.onmicrosoft.com"
       },
       "txt_verifications":{
-        "apple":"Kl2v1eZ3ss9vaLPL",
-        "atlassian":"YuqJCIC6ZfOUNsyev1yIYRpVyuYls6F8A7/8JLQtgR0JeaS/npQdORnRDVQZQBdQ",
-        "microsoft":"ms58624801"
+        "microsoft":"7A9E0574FCA0E42B433BCCB9BF5975C3D8DD14FF",
+        "apple":"vOTD3mWuYJy3kyil",
+        "atlassian":"YuqJCIC6ZfOUNsyev1yIYRpVyuYls6F8A7/8JLQtgR0JeaS/npQdORnRDVQZQBdQ"
       },
       "tenant":"Federated"
     },
@@ -1622,7 +1622,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -1820,7 +1820,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2022,7 +2022,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2422,7 +2422,7 @@
         "microsoft":"ms89615024",
         "apple":"81hvIlXX2kAx4u4U"
       },
-      "smtp_banner":"220 hkmgw1.holstebro.dk ESMTP Smtpd; Mon, 30 Nov 2026 16:10:29 +0100"
+      "smtp_banner":"220 hkmgw1.holstebro.dk ESMTP Smtpd; Mon, 7 Dec 2026 15:50:56 +0100"
     },
     "DK-665":{
       "bfs":"DK-665",
@@ -2446,7 +2446,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -6752,7 +6752,7 @@
         "autodiscover_cname":"autodiscover.outlook.com"
       },
       "txt_verifications":{
-        "microsoft":"2D2846F37AF917C047EB708C5ED317DC62836BAB"
+        "microsoft":"ms40403648"
       },
       "tenant":"Managed"
     },
@@ -9130,8 +9130,8 @@
       },
       "txt_verifications":{
         "google":"6BQb5D56srOxLExDJsijbcKDd7Y7oyzVFea-siybYsY",
-        "microsoft":"ms61089014",
-        "apple":"38hHrERcffaQxiQr"
+        "apple":"38hHrERcffaQxiQr",
+        "microsoft":"ms61089014"
       },
       "tenant":"Managed"
     },
@@ -14100,7 +14100,7 @@
       "txt_verifications":{
         "microsoft":"ms85240966"
       },
-      "smtp_banner":"220 mail.elektron.fo ESMTP Smtpd; Mon, 30 Nov 2026 15:10:27 GMT"
+      "smtp_banner":"220 mail.elektron.fo ESMTP Smtpd; Mon, 7 Dec 2026 14:50:56 GMT"
     },
     "FO-27":{
       "bfs":"FO-27",
@@ -36395,7 +36395,7 @@
         "apple":"J4jQJVMce5aeSqy9",
         "microsoft":"ms47412557"
       },
-      "smtp_banner":"550 5.5.0 128.85.46.210 is blocklisted by FortiGuard. This email from IP  has been rejected. The email message was detected as spam."
+      "smtp_banner":"220 smtpforti.hofors.se ESMTP Smtpd; Mon, 7 Dec 2026 15:50:56 +0100"
     },
     "SE-2121":{
       "bfs":"SE-2121",
@@ -37157,7 +37157,7 @@
         "apple":"YKCmIh2glwnKzcob",
         "microsoft":"ms98548991"
       },
-      "smtp_banner":"220 mailgw.ostersund.se ESMTP Smtpd; Mon, 30 Nov 2026 16:10:26 +0100"
+      "smtp_banner":"220 mailgw.ostersund.se ESMTP Smtpd; Mon, 7 Dec 2026 15:50:56 +0100"
     },
     "SE-2401":{
       "bfs":"SE-2401",
@@ -37873,6 +37873,10 @@
       ],
       "autodiscover":{
         "autodiscover_cname":"autodiscover.outlook.com"
+      },
+      "txt_verifications":{
+        "microsoft":"ms96992426",
+        "apple":"6D7VGDtcYpda0Lq9"
       }
     },
     "SE-2521":{
