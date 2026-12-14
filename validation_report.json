@@ -1,7 +1,7 @@
 {
   "total": 1149,
-  "average_score": 90.2,
-  "high_confidence_pct": 90.3,
+  "average_score": 90.3,
+  "high_confidence_pct": 90.4,
   "quality_passed": true,
   "entries": {
     "DK-101": {
@@ -1122,12 +1122,11 @@
       "name": "Læsø",
       "provider": "microsoft",
       "domain": "laesoe.dk",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "DK-840": {
@@ -4205,13 +4204,13 @@
     },
     "FI-761": {
       "name": "Somero",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "somero.fi",
-      "confidence": 93,
+      "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -6944,9 +6943,8 @@
       "name": "Gildeskål",
       "provider": "microsoft",
       "domain": "gildeskal.kommune.no",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
@@ -7081,13 +7079,11 @@
       "name": "Vestvågøy",
       "provider": "microsoft",
       "domain": "vestvagoy.kommune.no",
-      "confidence": 88,
+      "confidence": 93,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -7168,13 +7164,12 @@
       "name": "Moskenes",
       "provider": "microsoft",
       "domain": "moskenes.kommune.no",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "NO-1875": {
@@ -10458,9 +10453,9 @@
       "name": "Värmdö",
       "provider": "microsoft",
       "domain": "varmdo.se",
-      "confidence": 68,
+      "confidence": 70,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "provider_classified"
       ]
     },
@@ -10980,14 +10975,14 @@
     },
     "SE-0561": {
       "name": "Åtvidaberg",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "atvidaberg.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0562": {
@@ -11455,14 +11450,14 @@
     },
     "SE-0884": {
       "name": "Vimmerby",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "vimmerby.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0885": {
@@ -12534,13 +12529,12 @@
       "name": "Mariestad",
       "provider": "microsoft",
       "domain": "mariestad.se",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "SE-1494": {
@@ -13272,14 +13266,13 @@
     },
     "SE-2104": {
       "name": "Hofors",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "hofors.se",
       "confidence": 80,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "SE-2121": {
@@ -13402,12 +13395,12 @@
     },
     "SE-2280": {
       "name": "Härnösand",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "harnosand.se",
-      "confidence": 90,
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },

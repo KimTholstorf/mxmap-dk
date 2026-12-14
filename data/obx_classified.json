@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T14:59:10.175380+00:00",
+  "generated": "2026-12-14T20:34:51.817216+00:00",
   "companies": [
     {
       "ticker": "DNB",
@@ -17,7 +17,6 @@
       ],
       "spf": "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com ~all",
       "mx_countries": [
-        "GB",
         "US"
       ],
       "gateway": "proofpoint",
@@ -561,8 +560,8 @@
       "tenant": null,
       "provider": "independent",
       "reason": "MX (mx.netidentity.com.cust.hostedemail.com, mx.netidentity.com.cust.hostedemail.com) is self-hosted",
-      "smtp_banner": "220 mx.hostedemail.com ESMTP he-tls-proxy",
-      "smtp_software": "mx.hostedemail.com ESMTP he-tls-proxy"
+      "smtp_banner": "",
+      "smtp_software": ""
     },
     {
       "ticker": "BAKKA",

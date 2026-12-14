@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T14:55:57.689373+00:00",
+  "generated": "2026-12-14T20:34:15.878022+00:00",
   "companies": [
     {
       "ticker": "ABB",
@@ -317,8 +317,8 @@
       "tenant": null,
       "provider": "independent",
       "reason": "MX (mx01.handelsbanken.se, mx02.handelsbanken.se) is self-hosted",
-      "smtp_banner": "220 mx01.handelsbanken.se ESMTP",
-      "smtp_software": "mx01.handelsbanken.se ESMTP"
+      "smtp_banner": "",
+      "smtp_software": ""
     },
     {
       "ticker": "HM-B",
@@ -589,8 +589,8 @@
       "tenant": null,
       "provider": "independent",
       "reason": "MX (smtp-01.seb.se, smtp-02.seb.se) is self-hosted",
-      "smtp_banner": "220 smtp-01.seb.se ESMTP Ready",
-      "smtp_software": "smtp-01.seb.se ESMTP Ready"
+      "smtp_banner": "",
+      "smtp_software": ""
     },
     {
       "ticker": "SKA-B",
@@ -664,8 +664,8 @@
       "tenant": null,
       "provider": "independent",
       "reason": "MX (mail1.swedbank.se, mail2.swedbank.se) is self-hosted",
-      "smtp_banner": "220 mail1.swedbank.se ESMTP",
-      "smtp_software": "mail1.swedbank.se ESMTP"
+      "smtp_banner": "",
+      "smtp_software": ""
     },
     {
       "ticker": "TEL2-B",
