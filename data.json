@@ -1,5 +1,5 @@
 {
-  "generated":"2026-12-14T20:32:58Z",
+  "generated":"2026-12-21T11:36:15Z",
   "total":1149,
   "counts":{
     "google":14,
@@ -170,7 +170,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -504,7 +504,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -1008,7 +1008,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ]
@@ -1138,7 +1138,8 @@
       ],
       "autodiscover":{
         "autodiscover_srv":"maildiscover.simply.com"
-      }
+      },
+      "smtp_banner":"220 mx.simply.com ready"
     },
     "DK-320":{
       "bfs":"DK-320",
@@ -1162,7 +1163,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -1265,7 +1266,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -1621,7 +1622,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -1822,7 +1823,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2024,7 +2025,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2423,7 +2424,8 @@
         "apple":"81hvIlXX2kAx4u4U",
         "google":"ve9cHf-rPpcGh86czrpP41K5ivV37JL_sBd7jjICn7c",
         "microsoft":"ms89615024"
-      }
+      },
+      "smtp_banner":"220 hkmgw1.holstebro.dk ESMTP Smtpd; Mon, 21 Dec 2026 12:36:27 +0100"
     },
     "DK-665":{
       "bfs":"DK-665",
@@ -2447,7 +2449,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2548,7 +2550,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2611,7 +2613,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -2831,7 +2833,8 @@
       "txt_verifications":{
         "google":"Tc3f_jqZQYszskitmTKyFtG4p4qPtx8DGsmChOOmW5w",
         "apple":"5Ge0HilIOmfVOqFd"
-      }
+      },
+      "smtp_banner":"220 mta01.scanscope.net v10.0.0.0 ESMTP ready"
     },
     "DK-760":{
       "bfs":"DK-760",
@@ -3083,7 +3086,7 @@
         3292,
         3308
       ],
-      "isp_name":"TDC/Nuuday (DK)",
+      "isp_name":"TDC NET (DK)",
       "mx_countries":[
         "DK"
       ],
@@ -6753,7 +6756,7 @@
         "autodiscover_cname":"autodiscover.outlook.com"
       },
       "txt_verifications":{
-        "microsoft":"ms40403648"
+        "microsoft":"2D2846F37AF917C047EB708C5ED317DC62836BAB"
       },
       "tenant":"Managed"
     },
@@ -9000,8 +9003,8 @@
         "selector2":"selector2-nokiankaupunki-fi._domainkey.tampereenseutu.onmicrosoft.com"
       },
       "txt_verifications":{
-        "apple":"ttjKuqO96OPfAU7m",
-        "microsoft":"ms16719869"
+        "microsoft":"ms16719869",
+        "apple":"ttjKuqO96OPfAU7m"
       },
       "tenant":"Managed"
     },
@@ -9130,8 +9133,8 @@
         "selector2":"selector2-narpes-fi._domainkey.narpes.onmicrosoft.com"
       },
       "txt_verifications":{
-        "google":"6BQb5D56srOxLExDJsijbcKDd7Y7oyzVFea-siybYsY",
         "apple":"38hHrERcffaQxiQr",
+        "google":"6BQb5D56srOxLExDJsijbcKDd7Y7oyzVFea-siybYsY",
         "microsoft":"ms61089014"
       },
       "tenant":"Managed"
@@ -10837,6 +10840,9 @@
       ],
       "autodiscover":{
         "autodiscover_cname":"autodiscover.outlook.com"
+      },
+      "txt_verifications":{
+        "google":"qCgtZ90Fs9tzzE7xBXEyCO9PRusTOGLzFC2_IV9QvDk"
       }
     },
     "FI-710":{
@@ -11929,6 +11935,9 @@
       ],
       "autodiscover":{
         "autodiscover_cname":"autodiscover.outlook.com"
+      },
+      "txt_verifications":{
+        "google":"JSnyHp6eB-M__l8vohz4XXvOpggYzdrjtH7nk0i1-w8"
       }
     },
     "FI-832":{
@@ -13433,7 +13442,8 @@
       ],
       "mx_countries":[
         "US"
-      ]
+      ],
+      "smtp_banner":"220 Mailgun Influx ready"
     },
     "FO-03":{
       "bfs":"FO-03",
@@ -13458,7 +13468,8 @@
       ],
       "autodiscover":{
         "autodiscover_srv":"maildiscover.simply.com"
-      }
+      },
+      "smtp_banner":"220 mx.simply.com ready"
     },
     "FO-04":{
       "bfs":"FO-04",
@@ -13868,7 +13879,8 @@
       ],
       "mx_countries":[
         "US"
-      ]
+      ],
+      "smtp_banner":"220-Welcome, please wait..."
     },
     "FO-19":{
       "bfs":"FO-19",
@@ -14107,7 +14119,8 @@
       },
       "txt_verifications":{
         "microsoft":"ms85240966"
-      }
+      },
+      "smtp_banner":"220 mail.elektron.fo ESMTP Smtpd; Mon, 21 Dec 2026 11:36:28 GMT"
     },
     "FO-27":{
       "bfs":"FO-27",
@@ -14596,7 +14609,8 @@
       ],
       "mx_countries":[
         "IS"
-      ]
+      ],
+      "smtp_banner":"220 mx-biz.simnet.is ESMTP"
     },
     "IS-0009":{
       "bfs":"IS-0009",
@@ -37151,7 +37165,8 @@
       "txt_verifications":{
         "microsoft":"ms98548991",
         "apple":"YKCmIh2glwnKzcob"
-      }
+      },
+      "smtp_banner":"220 mailgw.ostersund.se ESMTP Smtpd; Mon, 21 Dec 2026 12:36:28 +0100"
     },
     "SE-2401":{
       "bfs":"SE-2401",
