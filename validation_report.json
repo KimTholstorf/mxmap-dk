@@ -7345,12 +7345,11 @@
       "name": "Asker",
       "provider": "microsoft",
       "domain": "asker.kommune.no",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -8214,12 +8213,12 @@
       "name": "Sør-Fron",
       "provider": "microsoft",
       "domain": "sor-fron.kommune.no",
-      "confidence": 78,
+      "confidence": 93,
       "flags": [
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "NO-3439": {
@@ -10224,10 +10223,11 @@
       "name": "Sør-Varanger",
       "provider": "microsoft",
       "domain": "sor-varanger.kommune.no",
-      "confidence": 70,
+      "confidence": 75,
       "flags": [
         "spf_strict",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "NO-5607": {
@@ -10245,13 +10245,11 @@
       "name": "Kárášjohka - Karasjok",
       "provider": "microsoft",
       "domain": "karasjok.kommune.no",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -12708,9 +12706,9 @@
       "name": "Grum",
       "provider": "microsoft",
       "domain": "grums.se",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -13553,13 +13551,11 @@
       "name": "Nordmaling",
       "provider": "microsoft",
       "domain": "nordmaling.se",
-      "confidence": 95,
+      "confidence": 75,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "SE-2403": {

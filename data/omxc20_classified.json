@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:54:08.483074+00:00",
+  "generated": "2026-12-28T13:11:56.363123+00:00",
   "companies": [
     {
       "ticker": "NOVO B",
@@ -85,7 +85,7 @@
       "mx": [
         "orsted-com.mail.protection.outlook.com"
       ],
-      "spf": "v=spf1 ip4:194.28.248.218 ip4:194.28.248.221 ip4:131.207.55.52 ip4:131.207.55.53 ip4:159.122.219.43 include:aspmx.pardot.com include:msg-out._spf.onevoice.no include:_spf-dc2.successfactors.com include:musvc.com include:_spf.etrack1.com include:spf.app.jaggaer.com include:spf.protection.outlook.com -all",
+      "spf": "v=spf1 ip4:194.28.248.218 ip4:194.28.248.221 ip4:131.207.55.52 ip4:131.207.55.53 ip4:159.122.219.43 include:aspmx.pardot.com include:msg-out._spf.onevoice.no include:_spf-dc2.successfactors.com include:musvc.com include:_spf.etrack1.com include:spf.protection.outlook.com -all",
       "mx_countries": [
         "US"
       ],
